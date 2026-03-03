@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Relógio Poedagar 921 — Elegância, presença e estilo marcante. Entrega em Maputo. Pagamento na entrega."/>
+  <title>Poedagar 921 — O Relógio Que Eleva Teu Estilo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #b8973a;
+      --gold-light: #d4b050;
+      --gold-pale: #f5e9c8;
+      --dark: #0e0e0e;
+      --dark2: #161616;
+      --dark3: #1e1e1e;
+      --white: #faf8f4;
+      --muted: #888;
+      --red: #c0392b;
+      --red-light: #e74c3c;
+      --green: #1a7a3c;
+      --green-cta: #1e8f46;
+      --green-hover: #22a050;
+      --green-light: #e8f7ee;
+      --border: #2c2c2c;
+      --serif: 'Playfair Display', serif;
+      --sans: 'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--white);
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    /* ─── URGENCY BAR ─── */
+    .urgency-bar {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      padding: 0.6rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 200;
+    }
+    .urgency-bar span { font-weight: 300; opacity: 0.9; }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: var(--dark);
+      min-height: 100vh;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem 4rem;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 50% 40%, rgba(184,151,58,0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 30% at 80% 10%, rgba(184,151,58,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-noise {
+      position: absolute; inset: 0;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .badge-limited {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.45rem 1.2rem;
+      border-radius: 2rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      z-index: 2;
+      animation: pulse-badge 2s ease-in-out infinite;
+    }
+    .badge-limited::before {
+      content: '';
+      width: 7px; height: 7px;
+      background: #fff;
+      border-radius: 50%;
+      animation: blink 1s ease-in-out infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+    @keyframes pulse-badge { 0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,0.4)} 50%{box-shadow:0 0 0 8px rgba(192,57,43,0)} }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 7vw, 4.2rem);
+      color: var(--white);
+      line-height: 1.1;
+      max-width: 720px;
+      position: relative;
+      z-index: 2;
+      margin-bottom: 1rem;
+    }
+    .hero h1 em {
+      color: var(--gold-light);
+      font-style: normal;
+      display: block;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+      color: #aaa;
+      max-width: 520px;
+      line-height: 1.7;
+      font-weight: 300;
+      margin-bottom: 2.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Price block */
+    .price-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.3rem;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+    .price-old {
+      font-size: 1.1rem;
+      color: #666;
+      text-decoration: line-through;
+      font-weight: 400;
+    }
+    .price-new {
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 8vw, 4rem);
+      color: var(--gold-light);
+      line-height: 1;
+    }
+    .price-save {
+      background: rgba(26,122,60,0.9);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.8rem;
+      border-radius: 2rem;
+      letter-spacing: 0.08em;
+    }
+
+    /* CTA Button */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      background: var(--green-cta);
+      color: #fff;
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      font-weight: 600;
+      padding: 1.1rem 2.4rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: all 0.25s;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 4px 24px rgba(26,122,60,0.35);
+      max-width: 420px;
+      width: 100%;
+    }
+    .btn-cta:hover {
+      background: var(--green-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(26,122,60,0.45);
+    }
+    .btn-cta svg { flex-shrink: 0; }
+
+    .hero-trust {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1.5rem;
+      position: relative;
+      z-index: 2;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      color: #777;
+    }
+    .trust-item span { color: var(--gold); font-size: 1rem; }
+
+    /* Countdown */
+    .countdown-wrap {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(184,151,58,0.2);
+      border-radius: 8px;
+      padding: 1.2rem 2rem;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+    .countdown-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+      font-weight: 500;
+    }
+    .countdown {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      align-items: center;
+    }
+    .cd-unit {
+      text-align: center;
+    }
+    .cd-num {
+      font-family: var(--serif);
+      font-size: 2.4rem;
+      color: var(--white);
+      line-height: 1;
+      display: block;
+      min-width: 2.5rem;
+    }
+    .cd-label {
+      font-size: 0.65rem;
+      color: #666;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 0.2rem;
+    }
+    .cd-sep {
+      font-family: var(--serif);
+      font-size: 2rem;
+      color: var(--gold);
+      opacity: 0.5;
+      margin-bottom: 0.6rem;
+    }
+
+    /* ─── WATCH VISUAL ─── */
+    .watch-section {
+      background: #f7f4ee;
+      padding: 5rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .watch-section::before {
+      content: 'POEDAGAR';
+      position: absolute;
+      font-family: var(--serif);
+      font-size: 22vw;
+      color: rgba(0,0,0,0.04);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .watch-container {
+      position: relative;
+      display: inline-block;
+      max-width: 340px;
+      width: 100%;
+    }
+
+    .watch-badge-premium {
+      position: absolute;
+      top: -12px; right: -12px;
+      background: var(--gold);
+      color: var(--dark);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.5rem 0.9rem;
+      border-radius: 2rem;
+      z-index: 3;
+      box-shadow: 0 4px 16px rgba(184,151,58,0.4);
+    }
+
+    /* SVG Watch */
+    .watch-svg-wrap {
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 30px 60px rgba(0,0,0,0.2));
+      animation: watch-float 5s ease-in-out infinite;
+    }
+    @keyframes watch-float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .section-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .section-tag::before, .section-tag::after {
+      content: '';
+      width: 2.5rem; height: 1px;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      font-size: 0.95rem;
+      color: #666;
+      line-height: 1.7;
+      max-width: 480px;
+      margin: 0 auto 3rem;
+      font-weight: 300;
+    }
+
+    /* ─── BENEFITS ─── */
+    .benefits {
+      padding: 5rem 1.5rem;
+      background: var(--white);
+      text-align: center;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .benefit-card {
+      background: #fff;
+      border: 1px solid #ece9e0;
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      text-align: left;
+      transition: all 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .benefit-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+      transform-origin: left;
+    }
+    .benefit-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+    .benefit-card:hover::after { transform: scaleX(1); }
+
+    .benefit-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .benefit-card h3 {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      color: var(--dark);
+    }
+
+    .benefit-card p {
+      font-size: 0.88rem;
+      color: #777;
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials {
+      background: var(--dark2);
+      padding: 5rem 1.5rem;
+      text-align: center;
+    }
+    .testimonials .section-title { color: var(--white); }
+    .testimonials .section-desc { color: #888; }
+    .testimonials .section-tag { color: var(--gold); }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .testi-card {
+      background: var(--dark3);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      text-align: left;
+      position: relative;
+    }
+    .testi-card::before {
+      content: '"';
+      font-family: var(--serif);
+      font-size: 5rem;
+      color: var(--gold);
+      opacity: 0.15;
+      position: absolute;
+      top: -0.5rem; left: 1rem;
+      line-height: 1;
+    }
+
+    .testi-stars {
+      color: var(--gold);
+      font-size: 0.9rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .testi-text {
+      font-size: 0.9rem;
+      color: #bbb;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+      font-weight: 300;
+      font-style: italic;
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .testi-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), #8a6a1a);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--serif);
+      font-size: 1rem;
+      color: var(--dark);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .testi-name {
+      font-weight: 600;
+      color: var(--white);
+      font-size: 0.9rem;
+    }
+    .testi-location {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+    .testi-verified {
+      font-size: 0.7rem;
+      color: var(--green-cta);
+      display: flex; align-items: center; gap: 0.3rem;
+    }
+
+    /* ─── OBJECTIONS ─── */
+    .objections {
+      padding: 5rem 1.5rem;
+      background: #f7f4ee;
+      text-align: center;
+    }
+
+    .obj-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .obj-item {
+      background: #fff;
+      border-radius: 12px;
+      padding: 2rem 1.2rem;
+      border: 1px solid #ece9e0;
+      text-align: center;
+    }
+    .obj-icon { font-size: 2.2rem; margin-bottom: 0.75rem; display: block; }
+    .obj-item h4 { font-family: var(--serif); font-size: 1rem; margin-bottom: 0.5rem; }
+    .obj-item p { font-size: 0.83rem; color: #777; line-height: 1.6; font-weight: 300; }
+
+    /* ─── URGENCY SECTION ─── */
+    .urgency-section {
+      background: linear-gradient(135deg, #1a0a0a 0%, #2d0d0d 100%);
+      padding: 5rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .urgency-section::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(192,57,43,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .urgency-section .section-tag { color: var(--red-light); }
+    .urgency-section .section-tag::before, .urgency-section .section-tag::after { background: var(--red-light); }
+    .urgency-section .section-title { color: var(--white); }
+
+    .stock-bar-wrap {
+      max-width: 380px;
+      margin: 0 auto 1rem;
+      text-align: left;
+    }
+    .stock-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: #bbb;
+      margin-bottom: 0.5rem;
+    }
+    .stock-label strong { color: var(--red-light); }
+    .stock-bar {
+      height: 8px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .stock-fill {
+      height: 100%;
+      width: 23%;
+      background: linear-gradient(90deg, var(--red), var(--red-light));
+      border-radius: 4px;
+      animation: stock-pulse 2s ease-in-out infinite;
+    }
+    @keyframes stock-pulse { 0%,100%{opacity:1} 50%{opacity:0.75} }
+
+    .urgency-points {
+      list-style: none;
+      max-width: 400px;
+      margin: 2rem auto;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .urgency-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: #ccc;
+      font-weight: 300;
+    }
+    .urgency-points li::before {
+      content: '⚡';
+      flex-shrink: 0;
+    }
+
+    /* ─── CTA SECTION ─── */
+    .cta-section {
+      background: var(--dark);
+      padding: 5rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(184,151,58,0.07) 0%, transparent 70%);
+    }
+
+    .cta-section .section-title { color: var(--white); position: relative; z-index: 2; }
+
+    .cta-price-final {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 1.5rem auto;
+      position: relative; z-index: 2;
+    }
+    .cta-price-final .price-old { color: #555; }
+    .cta-price-final .price-new { color: var(--gold-light); }
+
+    .payment-badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.5rem auto 2rem;
+      position: relative; z-index: 2;
+    }
+    .pay-badge {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #bbb;
+      font-size: 0.78rem;
+      padding: 0.45rem 1rem;
+      border-radius: 2rem;
+      display: flex; align-items: center; gap: 0.4rem;
+    }
+    .pay-badge span { font-size: 1rem; }
+
+    .cta-section .btn-cta { margin: 0 auto; position: relative; z-index: 2; }
+
+    .guarantee-note {
+      font-size: 0.78rem;
+      color: #666;
+      margin-top: 1.2rem;
+      position: relative; z-index: 2;
+    }
+    .guarantee-note strong { color: var(--green-cta); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #080808;
+      padding: 3rem 1.5rem 6rem;
+      text-align: center;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    .footer-logo {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-text {
+      font-size: 0.83rem;
+      color: #555;
+      line-height: 1.7;
+      max-width: 440px;
+      margin: 0 auto 1.5rem;
+      font-weight: 300;
+    }
+
+    .footer-cta-last {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-fine {
+      font-size: 0.72rem;
+      color: #333;
+      margin-top: 2rem;
+    }
+
+    /* ─── FLOATING BUTTON ─── */
+    .float-btn {
+      position: fixed;
+      bottom: 1.5rem; right: 1.5rem;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--green-cta);
+      color: #fff;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.85rem 1.4rem;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 30px rgba(26,122,60,0.5);
+      transition: all 0.25s;
+      letter-spacing: 0.02em;
+      animation: float-pulse 3s ease-in-out infinite;
+    }
+    .float-btn:hover {
+      background: var(--green-hover);
+      transform: scale(1.05);
+      box-shadow: 0 10px 40px rgba(26,122,60,0.6);
+    }
+    @keyframes float-pulse {
+      0%,100%{box-shadow:0 6px 30px rgba(26,122,60,0.5)}
+      50%{box-shadow:0 6px 40px rgba(26,122,60,0.8)}
+    }
+
+    /* ─── DIVIDERS ─── */
+    .divider-gold {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.3;
+      border: none;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 640px) {
+      .hero { padding: 3rem 1.2rem 3.5rem; }
+      .countdown { gap: 0.6rem; }
+      .cd-num { font-size: 1.8rem; }
+      .float-btn span { display: none; }
+      .float-btn { padding: 0.9rem; border-radius: 50%; }
+      .benefits-grid, .testi-grid, .obj-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ─── FADE IN ─── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ─── URGENCY BAR ─── -->
+  <div class="urgency-bar">
+    🔥 PROMOÇÃO LIMITADA — Desconto válido enquanto durar o estoque &nbsp;<span>| Maputo · Pagamento na Entrega</span>
+  </div>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero">
+    <div class="hero-noise"></div>
+
+    <div class="badge-limited">Oferta por Tempo Limitado</div>
+
+    <h1>
+      O Relógio Que Eleva o Teu Estilo<br/>
+      <em>e Impõe Presença em Qualquer Ambiente</em>
+    </h1>
+
+    <p class="hero-sub">
+      Poedagar 921 — acabamento premium, visual de luxo, para o homem que sabe o valor de uma boa primeira impressão.
+    </p>
+
+    <!-- Countdown -->
+    <div class="countdown-wrap">
+      <div class="countdown-label">⏱ Promoção termina em</div>
+      <div class="countdown">
+        <div class="cd-unit">
+          <span class="cd-num" id="cd-h">10</span>
+          <div class="cd-label">Horas</div>
+        </div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit">
+          <span class="cd-num" id="cd-m">00</span>
+          <div class="cd-label">Minutos</div>
+        </div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit">
+          <span class="cd-num" id="cd-s">00</span>
+          <div class="cd-label">Segundos</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Price -->
+    <div class="price-block">
+      <span class="price-old">Preço normal: 1.699 MZN</span>
+      <span class="price-new">1.600 MZN</span>
+      <span class="price-save">✓ Economizas 99 MZN hoje</span>
+    </div>
+
+    <!-- CTA -->
+    <a href="https://wa.me/258845344050?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Poedagar%20921" class="btn-cta" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Comprar Agora via WhatsApp
+    </a>
+
+    <div class="hero-trust">
+      <div class="trust-item"><span>🚚</span> Entrega em Maputo</div>
+      <div class="trust-item"><span>💵</span> Pagamento na Entrega</div>
+      <div class="trust-item"><span>🛡️</span> Sem risco · Sem adiantamento</div>
+    </div>
+  </section>
+
+  <hr class="divider-gold"/>
+
+  <!-- ─── WATCH VISUAL ─── -->
+  <section class="watch-section">
+    <div class="section-tag">O Produto</div>
+    <h2 class="section-title">Poedagar 921<br/>Elegância Que Se Sente no Pulso</h2>
+    <p class="section-desc">Um design que chama atenção antes mesmo de abrir a boca.</p>
+
+    <div class="watch-container">
+      <div class="watch-badge-premium">✦ Premium</div>
+      <div class="watch-svg-wrap">
+        <!-- Detailed SVG Watch Illustration -->
+        <svg viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg" width="320">
+          <!-- Strap top sheen -->
+          <defs>
+            <linearGradient id="strap" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#3a2a18"/>
+              <stop offset="30%" stop-color="#6b4c2a"/>
+              <stop offset="60%" stop-color="#8b6340"/>
+              <stop offset="100%" stop-color="#3a2a18"/>
+            </linearGradient>
+            <linearGradient id="case-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#d4b050"/>
+              <stop offset="25%" stop-color="#b8973a"/>
+              <stop offset="50%" stop-color="#8a6a1a"/>
+              <stop offset="75%" stop-color="#c8a840"/>
+              <stop offset="100%" stop-color="#7a5c10"/>
+            </linearGradient>
+            <linearGradient id="dial" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1a1a1a"/>
+              <stop offset="100%" stop-color="#0a0a0a"/>
+            </linearGradient>
+            <linearGradient id="glass-shine" x1="0" y1="0" x2="0.6" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <radialGradient id="lume" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#c8a84b" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#c8a84b" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- TOP STRAP -->
+          <path d="M118 10 Q118 6 122 6 L198 6 Q202 6 202 10 L202 100 L118 100 Z" fill="url(#strap)"/>
+          <line x1="128" y1="22" x2="192" y2="22" stroke="#7a5c30" stroke-width="1"/>
+          <line x1="128" y1="34" x2="192" y2="34" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="46" x2="192" y2="46" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="58" x2="192" y2="58" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="70" x2="192" y2="70" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="82" x2="192" y2="82" stroke="#7a5c30" stroke-width="0.5"/>
+
+          <!-- CASE outer ring -->
+          <rect x="65" y="95" width="190" height="230" rx="30" fill="url(#case-grad)"/>
+          <!-- CASE shadow inner -->
+          <rect x="72" y="102" width="176" height="216" rx="25" fill="#1a140a"/>
+          <!-- CASE bezel -->
+          <rect x="78" y="108" width="164" height="204" rx="22" fill="url(#case-grad)"/>
+          <!-- DIAL background -->
+          <rect x="85" y="115" width="150" height="190" rx="18" fill="url(#dial)"/>
+          <!-- Glass shine -->
+          <rect x="85" y="115" width="150" height="190" rx="18" fill="url(#glass-shine)"/>
+          <!-- Lume glow -->
+          <ellipse cx="160" cy="210" rx="70" ry="70" fill="url(#lume)"/>
+
+          <!-- Hour markers (12 dots) -->
+          <g fill="#c8a84b">
+            <!-- 12 o'clock -->
+            <rect x="156" y="126" width="8" height="14" rx="2"/>
+            <!-- 3 o'clock -->
+            <rect x="220" y="202" width="14" height="8" rx="2"/>
+            <!-- 6 o'clock -->
+            <rect x="156" y="270" width="8" height="14" rx="2"/>
+            <!-- 9 o'clock -->
+            <rect x="86" y="202" width="14" height="8" rx="2"/>
+          </g>
+          <!-- Small hour dots -->
+          <g fill="#c8a84b" opacity="0.6">
+            <circle cx="191" cy="132" r="3"/>
+            <circle cx="218" cy="157" r="3"/>
+            <circle cx="222" cy="183" r="3"/>
+            <circle cx="222" cy="230" r="3"/>
+            <circle cx="218" cy="256" r="3"/>
+            <circle cx="191" cy="280" r="3"/>
+            <circle cx="130" cy="280" r="3"/>
+            <circle cx="103" cy="256" r="3"/>
+            <circle cx="99" cy="230" r="3"/>
+            <circle cx="99" cy="183" r="3"/>
+            <circle cx="103" cy="157" r="3"/>
+            <circle cx="130" cy="132" r="3"/>
+          </g>
+
+          <!-- Date window -->
+          <rect x="185" y="200" width="28" height="20" rx="3" fill="#1a1a2e" stroke="#c8a84b" stroke-width="1"/>
+          <text x="199" y="214" font-family="serif" font-size="9" fill="#c8a84b" text-anchor="middle">03</text>
+
+          <!-- HANDS -->
+          <!-- Hour hand -->
+          <line x1="160" y1="210" x2="160" y2="160" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+          <!-- Minute hand -->
+          <line x1="160" y1="210" x2="194" y2="148" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- Second hand -->
+          <line x1="160" y1="230" x2="140" y2="170" stroke="#c8a84b" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Center cap -->
+          <circle cx="160" cy="210" r="6" fill="url(#case-grad)"/>
+          <circle cx="160" cy="210" r="3" fill="#fff"/>
+
+          <!-- POEDAGAR text -->
+          <text x="160" y="248" font-family="serif" font-size="10" fill="#c8a84b" text-anchor="middle" letter-spacing="3" opacity="0.9">POEDAGAR</text>
+          <text x="160" y="262" font-family="sans-serif" font-size="6.5" fill="#888" text-anchor="middle" letter-spacing="1.5">AUTOMATIC</text>
+
+          <!-- Crown (right side) -->
+          <rect x="256" y="198" width="14" height="24" rx="5" fill="url(#case-grad)"/>
+          <rect x="259" y="201" width="8" height="18" rx="3" fill="#9a7830"/>
+
+          <!-- BOTTOM STRAP -->
+          <path d="M118 320 L202 320 L202 414 Q202 418 198 418 L122 418 Q118 418 118 414 Z" fill="url(#strap)"/>
+          <line x1="128" y1="330" x2="192" y2="330" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="342" x2="192" y2="342" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="354" x2="192" y2="354" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="366" x2="192" y2="366" stroke="#7a5c30" stroke-width="0.5"/>
+          <line x1="128" y1="378" x2="192" y2="378" stroke="#7a5c30" stroke-width="0.5"/>
+          <!-- Buckle -->
+          <rect x="140" y="388" width="40" height="20" rx="4" fill="#6b4c2a" stroke="#c8a84b" stroke-width="1"/>
+          <line x1="160" y1="388" x2="160" y2="408" stroke="#c8a84b" stroke-width="1.5"/>
+          <line x1="140" y1="398" x2="180" y2="398" stroke="#c8a84b" stroke-width="1.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold"/>
+
+  <!-- ─── BENEFITS ─── -->
+  <section class="benefits fade-in">
+    <div class="section-tag">Porquê o Poedagar 921</div>
+    <h2 class="section-title">Mais Do Que Um Relógio.<br/>É Uma Declaração de Estilo.</h2>
+    <p class="section-desc">Cada detalhe foi pensado para o homem que não passa despercebido.</p>
+
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon">💎</span>
+        <h3>Acabamento Que Chama Atenção</h3>
+        <p>O Poedagar 921 tem um visual dourado que transmite sucesso. As pessoas reparam antes mesmo de te conhecerem.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">💧</span>
+        <h3>Vai Contigo a Qualquer Lugar</h3>
+        <p>Resistente à água. Não precisas tirar na chuva, no ginásio, ou em qualquer aventura do dia a dia.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">👔</span>
+        <h3>Do Trabalho ao Evento Especial</h3>
+        <p>Combina com fato, com casual e com tudo no meio. Um relógio versátil que eleva qualquer look.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🕐</span>
+        <h3>Confortável Para Usar Todos os Dias</h3>
+        <p>Pulseira macia, peso equilibrado. Esqueces que o tens no pulso — mas os outros não esquecem de o ver.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🏆</span>
+        <h3>Status Sem Gastar Uma Fortuna</h3>
+        <p>Parece que custou muito mais. Um investimento inteligente para quem quer aparência de sucesso a um preço justo.</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🎁</span>
+        <h3>Presente Perfeito</h3>
+        <p>Para si próprio ou para alguém especial. Presenteia com classe e elegância que fica na memória.</p>
+      </div>
+    </div>
+
+    <br/><br/>
+    <a href="https://wa.me/258845344050?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Poedagar%20921" class="btn-cta" target="_blank" rel="noopener" style="max-width:400px;margin:0 auto;display:flex;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Quero o Meu Poedagar 921
+    </a>
+  </section>
+
+  <hr class="divider-gold"/>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials fade-in">
+    <div class="section-tag">Depoimentos</div>
+    <h2 class="section-title">O Que Dizem os Clientes de Maputo</h2>
+    <p class="section-desc" style="color:#888">Resultados reais de homens que já fizeram a escolha certa.</p>
+
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Comprei sem ver pessoalmente e fiquei impressionado. Chegou rápido, a qualidade é mesmo boa. As pessoas no trabalho perguntaram onde comprei. Já recomendei para dois amigos.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div>
+            <div class="testi-name">Armindo Cossa</div>
+            <div class="testi-location">Sommerschield, Maputo</div>
+            <div class="testi-verified">✓ Compra verificada</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Estava com receio de pagar e não receber nada. Mas o pagamento é só na entrega, então resolvi arriscar. Não me arrependo. O relógio é bonito mesmo, parece muito mais caro.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">F</div>
+          <div>
+            <div class="testi-name">Fernando Machava</div>
+            <div class="testi-location">Matola, Maputo</div>
+            <div class="testi-verified">✓ Compra verificada</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Comprei para usar no meu casamento. Combinou perfeitamente com o fato. A minha família toda perguntou do relógio. Vou comprar outro modelo em breve.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">C</div>
+          <div>
+            <div class="testi-name">Carlos Muianga</div>
+            <div class="testi-location">Polana, Maputo</div>
+            <div class="testi-verified">✓ Compra verificada</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold"/>
+
+  <!-- ─── OBJECTIONS ─── -->
+  <section class="objections fade-in">
+    <div class="section-tag">A Tua Segurança</div>
+    <h2 class="section-title">Compra Sem Risco.<br/>Sem Stress.</h2>
+    <p class="section-desc">Removemos todas as razões para hesitar.</p>
+
+    <div class="obj-grid">
+      <div class="obj-item">
+        <span class="obj-icon">🏠</span>
+        <h4>Entrega em Maputo</h4>
+        <p>Entregamos no teu endereço em Maputo. Rápido, direto, sem complicações.</p>
+      </div>
+      <div class="obj-item">
+        <span class="obj-icon">💰</span>
+        <h4>Pagas Apenas Quando Receberes</h4>
+        <p>Zero adiantamento. Recebe o relógio, vê pessoalmente, e só depois pagas.</p>
+      </div>
+      <div class="obj-item">
+        <span class="obj-icon">📱</span>
+        <h4>Cash · E-mola · M-Pesa</h4>
+        <p>Paga como preferires. Aceitamos as formas mais convenientes para ti.</p>
+      </div>
+      <div class="obj-item">
+        <span class="obj-icon">🛡️</span>
+        <h4>Garantia de Satisfação</h4>
+        <p>Se não ficares satisfeito, falamos. O nosso objetivo é que fiques feliz com a compra.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold"/>
+
+  <!-- ─── URGENCY SECTION ─── -->
+  <section class="urgency-section fade-in">
+    <div class="section-tag" style="color:var(--red-light)">⚠ Atenção</div>
+    <h2 class="section-title" style="color:var(--white)">Estoque a Acabar.<br/>Promoção Quase No Fim.</h2>
+
+    <div class="stock-bar-wrap">
+      <div class="stock-label">
+        <span>Unidades disponíveis</span>
+        <strong>Apenas 23% restam</strong>
+      </div>
+      <div class="stock-bar">
+        <div class="stock-fill"></div>
+      </div>
+    </div>
+
+    <ul class="urgency-points">
+      <li>O desconto de 99 MZN é válido apenas enquanto durar o estoque</li>
+      <li>Quando as unidades acabarem, o preço volta a 1.699 MZN</li>
+      <li>Dezenas de homens em Maputo já garantiram o deles esta semana</li>
+      <li>Não deixes para amanhã o que podes garantir agora — de graça</li>
+    </ul>
+
+    <a href="https://wa.me/258845344050?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Poedagar%20921" class="btn-cta" target="_blank" rel="noopener" style="margin:0 auto;max-width:400px;display:flex;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Garantir o Meu Antes de Acabar
+    </a>
+  </section>
+
+  <!-- ─── CTA FINAL ─── -->
+  <section class="cta-section">
+    <div class="section-tag">Último Passo</div>
+    <h2 class="section-title">Pronto Para Mudar<br/>a Tua Imagem Hoje?</h2>
+
+    <div class="cta-price-final">
+      <span class="price-old" style="font-size:1rem;color:#555">De 1.699 MZN</span>
+      <span class="price-new" style="font-size:3.5rem">1.600 MZN</span>
+    </div>
+
+    <div class="payment-badges">
+      <div class="pay-badge"><span>💵</span> Cash</div>
+      <div class="pay-badge"><span>📱</span> E-mola</div>
+      <div class="pay-badge"><span>📲</span> M-Pesa</div>
+      <div class="pay-badge"><span>🚚</span> Entrega em Maputo</div>
+    </div>
+
+    <a href="https://wa.me/258845344050?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Poedagar%20921" class="btn-cta" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Comprar no WhatsApp — 1.600 MZN
+    </a>
+
+    <p class="guarantee-note">
+      <strong>✓ Sem adiantamento</strong> · Pagas só quando receberes · Entrega em Maputo
+    </p>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="footer-logo">Poedagar 921</div>
+    <p class="footer-text">
+      Atendimento humanizado e de confiança. Estamos aqui para te ajudar antes, durante e depois da compra. A tua satisfação é a nossa prioridade.
+    </p>
+    <p class="footer-cta-last">Ainda estás a pensar? A promoção não vai esperar por ti. 🕐</p>
+    <a href="https://wa.me/258845344050?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Poedagar%20921" class="btn-cta" target="_blank" rel="noopener" style="max-width:360px;margin:0 auto;display:flex;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Falar no WhatsApp Agora
+    </a>
+    <p class="footer-fine">© 2026 Poedagar 921 · Maputo, Moçambique · Todos os direitos reservados</p>
+  </footer>
+
+  <!-- ─── FLOATING BUTTON ─── -->
+  <a href="https://wa.me/258845344050?text=Quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Poedagar%20921"
+     class="float-btn" target="_blank" rel="noopener" aria-label="Comprar no WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Comprar no WhatsApp</span>
+  </a>
+
+  <!-- ─── JAVASCRIPT ─── -->
+  <script>
+    // ── COUNTDOWN (10 hours from page load, persisted in sessionStorage) ──
+    (function() {
+      const KEY = 'poedagar_deadline';
+      let deadline = sessionStorage.getItem(KEY);
+      if (!deadline) {
+        deadline = Date.now() + 10 * 60 * 60 * 1000;
+        sessionStorage.setItem(KEY, deadline);
+      } else {
+        deadline = parseInt(deadline);
+      }
+
+      function pad(n) { return String(n).padStart(2, '0'); }
+
+      function tick() {
+        const diff = deadline - Date.now();
+        if (diff <= 0) {
+          document.getElementById('cd-h').textContent = '00';
+          document.getElementById('cd-m').textContent = '00';
+          document.getElementById('cd-s').textContent = '00';
+          return;
+        }
+        const h = Math.floor(diff / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        document.getElementById('cd-h').textContent = pad(h);
+        document.getElementById('cd-m').textContent = pad(m);
+        document.getElementById('cd-s').textContent = pad(s);
+        requestAnimationFrame(function() { setTimeout(tick, 1000); });
+      }
+      tick();
+    })();
+
+    // ── SCROLL FADE-IN ──
+    (function() {
+      const els = document.querySelectorAll('.fade-in');
+      const io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(function(el) { io.observe(el); });
+    })();
+  </script>
+
+</body>
+</html>
